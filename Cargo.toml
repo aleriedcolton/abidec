@@ -1,0 +1,9 @@
+[package]
+name = "abidec"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claire Wallace"]
+description = "Static ABI return-data decoder for fixed-width Ethereum types."
+license = "MIT"
+
+[dependencies]
