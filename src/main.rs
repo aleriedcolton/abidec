@@ -33,3 +33,19 @@ fn main() -> ExitCode {
         }
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn usage_names_the_binary() {
+        assert!(usage().contains("abidec"));
+    }
+
+    #[test]
+    fn run_requires_two_arguments() {
+        assert!(run(&[]).is_err());
+        assert!(run(&["uint256".to_string()]).is_err());
+    }
+}
