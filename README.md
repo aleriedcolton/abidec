@@ -12,3 +12,5 @@ Output:
 uint256 42
 address 0x1111111111111111111111111111111111111111
 ```
+
+Invalid hex, unsupported types, or wrong word counts exit with status 2.
